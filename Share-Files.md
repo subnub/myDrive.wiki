@@ -1,0 +1,3 @@
+![Share Files](https://github.com/subnub/myDrive/blob/master/public/images/sharinggif.gif)
+
+Files can be shared by either making them public, or by creating a one time link. Making them public will allow the files to be downloaded by anyone, any number of times. But one time links can only be downloaded once, then the link is removed. You can always remove a file from being public or one time by pressing share on the context menu. 

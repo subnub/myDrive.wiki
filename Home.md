@@ -11,3 +11,4 @@ Wiki Links:
 * [Photo Viewer And Thumbnails](https://github.com/subnub/myDrive/wiki/Photo-Viewer-and-Thumbnails)
 * [Video Streaming](https://github.com/subnub/myDrive/wiki/Stream-Video)
 * [Move Files and Folders](https://github.com/subnub/myDrive/wiki/Move-Files-and-Folders)
+* [Search for Files and Folders](https://github.com/subnub/myDrive/wiki/Search-for-Files-and-Folders)

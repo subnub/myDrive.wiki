@@ -7,3 +7,4 @@ Wiki Links:
 * [Upload Files](https://github.com/subnub/myDrive/wiki/Upload-Files)
 * [Download Files](https://github.com/subnub/myDrive/wiki/Download-Files)
 * [Create Folders](https://github.com/subnub/myDrive/wiki/Create-Folders)
+* [Share Files](https://github.com/subnub/myDrive/wiki/Share-Files)

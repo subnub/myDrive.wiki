@@ -19,3 +19,19 @@ Users will also need to install MongoDB unless you're using some type of service
 [MongoDB Download](https://www.mongodb.com/try/download/community)
 
 [MongoDB Installation/Setup Guide](https://docs.mongodb.com/guides/server/install/)
+
+### 3. Downloading myDrive
+<div>
+<img src="https://github.com/subnub/myDrive/blob/master/github_images/gitdownload.png?raw=true" width="650">
+</div>
+Next, Download myDrive from the main Github page, the easiest way to do this is to select 'Download Zip' from the 'Clone and Download' section. But you can also clone myDrive with the following command. 
+
+`git clone https://github.com/subnub/myDrive.git`
+
+### 4. Setup myDrive
+<div>
+<img src="https://github.com/subnub/myDrive/blob/master/github_images/unzip.png?raw=true" width="650">
+</div>
+Next unzip the file, you should now have the following files, after this open up a terminal in the myDrive directory. 
+<img src="https://github.com/subnub/myDrive/blob/master/github_images/terminal.png?raw=true" width="650">
+</div>

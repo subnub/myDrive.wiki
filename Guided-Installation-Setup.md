@@ -6,6 +6,9 @@ This page will help beginners to install and run myDrive, in this guide we will 
 2. [Installing MongoDB](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#2-installing-mongodb)
 3. [Downloading myDrive](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#3-downloading-mydrive)
 4. [Setup myDrive](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#4-setup-mydrive)
+5. [Environment Variables](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#5-environment-variables)
+6. [Building myDrive](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#6-building-mydrive)
+7. [Running myDrive](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#7-running-mydrive)
 
 ### 1. Installing Node.js
 <div>

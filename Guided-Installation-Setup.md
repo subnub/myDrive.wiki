@@ -1,1 +1,21 @@
 ## Guided Installation
+
+This page will help beginners to install and run myDrive, in this guide we will run myDrive on a local machine, view the other guides to get myDrive running on Docker, or on a Droplet. 
+
+### 1. Installing Node.js
+<div>
+<img src="https://raw.githubusercontent.com/subnub/myDrive/master/github_images/nodedownload.png" width="650">
+</div>
+Users will first need to install Node.js, this is used to run myDrive, as well as install all of its dependencies. MyDrive works best with Node.js 13+, so I recommend using the latest version instead of the LTS.
+
+[Node.js Download](https://nodejs.org/en/download/current/)
+
+### 2. Installing MongoDB
+<div>
+<img src="https://github.com/subnub/myDrive/blob/master/github_images/mongodownload.png?raw=true" width="650">
+</div>
+Users will also need to install MongoDB unless you're using some type of service like Atlas or DocumentDB, MongoDB is used to store all the user, and file metadata information. 
+
+[MongoDB Download](https://www.mongodb.com/try/download/community)
+
+[MongoDB Installation/Setup Guide](https://docs.mongodb.com/guides/server/install/)

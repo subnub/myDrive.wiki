@@ -42,7 +42,8 @@ Next, Download myDrive from the main Github page, the easiest way to do this is 
 </div>
 
 Next unzip the file, you should now have the following files, after this open up a terminal in the myDrive directory.
-<div> 
+<div>
+<space> 
 <img src="https://github.com/subnub/myDrive/blob/master/github_images/terminal.png?raw=true" width="650">
 </div>
 

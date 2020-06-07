@@ -1,8 +1,11 @@
 ## Guided Installation
 
 This page will help beginners to install and run myDrive, in this guide we will run myDrive on a local machine, view the other guides to get myDrive running on Docker, or on a Droplet. 
-
-* [Installing Node.js](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#1-installing-nodejs)
+ 
+1. [Installing Node.js](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#1-installing-nodejs)
+2. [Installing MongoDB](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#2-installing-mongodb)
+3. [Downloading myDrive](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#3-downloading-mydrive)
+4. [Setup myDrive](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#4-setup-mydrive)
 
 ### 1. Installing Node.js
 <div>

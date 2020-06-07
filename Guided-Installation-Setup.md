@@ -115,3 +115,51 @@ Next myDrive will ask if you have the SSL certificate, this allows data to be en
 </div>
 
 You should get the following message if all the environment variables were created successfully. 
+
+### 6. Building myDrive
+
+Users must first build myDrive, this is only needed to be done once (or every time you update to a new version of myDrive). Run the following command to build myDrive.
+
+`npm run build`
+
+<div> 
+<img src="https://github.com/subnub/myDrive/blob/master/github_images/setup10.png?raw=true" width="650">
+</div>
+
+If the build finishes successfully, you will get the following output. 
+
+Recommended: Create the Database indexes, this will improve the mongoDB performance when searching for files, mongoDB must be running for this command to work, use the following command. 
+
+`npm run create-indexes-database`
+
+### 7. Running myDrive 
+
+To start myDrive use the following command. 
+
+`npm run start`
+
+<div> 
+<img src="https://github.com/subnub/myDrive/blob/master/github_images/setup11.png?raw=true" width="650">
+</div>
+
+Before myDrive starts up the myDrive server, it will first create a webUI to navigate to in order to enter the encryption key (unless you selected otherwise in the previous steps), use any web browser on the local machine, and navigate to. 
+
+http://localhost:3000
+
+<div> 
+<img src="https://github.com/subnub/myDrive/blob/master/github_images/setup12.png?raw=true" width="650">
+</div>
+
+This is the WebUI, enter the encryption key here, DO NOT lose this encryption key, there is no way to recover a lost encryption key, and all of your data will be lost. 
+
+<div> 
+<img src="https://github.com/subnub/myDrive/blob/master/github_images/setup13.png?raw=true" width="650">
+</div>
+
+When the encryption key is entered, myDrive will start the main server, and you should have the following output. 
+
+<div> 
+<img src="https://github.com/subnub/myDrive/blob/master/github_images/setup14.png?raw=true" width="650">
+</div>
+
+MyDrive is now running! Now just navigate to the client URL you entered earlier (Your local machine's IP address, or the domain name), and create a new account!

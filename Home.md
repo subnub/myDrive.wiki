@@ -5,6 +5,7 @@ Here you will find a list of myDrive features, with more detailed examples.
 Wiki Links:
 
 * [Guided Installation/Setup](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup)
+* [Guided Installation/Setup (Docker)](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup-(Docker))
 * [Upload Files](https://github.com/subnub/myDrive/wiki/Upload-Files)
 * [Download Files](https://github.com/subnub/myDrive/wiki/Download-Files)
 * [Create Folders](https://github.com/subnub/myDrive/wiki/Create-Folders)

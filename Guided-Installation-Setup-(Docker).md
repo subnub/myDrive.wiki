@@ -6,6 +6,7 @@ This page will help beginners to install and run myDrive, this guide will run my
 2. [Downloading myDrive](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup-(Docker)#2-downloading-mydrive)
 3. [Setup myDrive](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup-(Docker)#3-setup-mydrive)
 4. [Environment Variables](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup-(Docker)#4-environment-variables)
+5. [Building myDrive]
 
 ### 1. Installing Docker
 <div>
@@ -97,3 +98,49 @@ Next myDrive will ask if you have the SSL certificate, this allows data to be en
 </div>
 
 You should get the following message if all the environment variables were created successfully. 
+
+### 5. Building myDrive
+
+Users must first build the Docker image, to do this run the following command.
+
+`docker-compose build`
+
+<div> 
+<img src="https://github.com/subnub/myDrive/blob/master/github_images/setup17.png?raw=true" width="650">
+</div>
+
+If the build finishes successfully, you will get the following output. 
+
+### 6. Running myDrive 
+
+To start myDrive use the following command. 
+
+`docker-compose up`
+
+or 
+
+`docker-compose up -d` 
+
+The '-d' will run myDrive in detached mode, if you wish to keep myDrive running in the current terminal, use the first command instead. 
+
+<div> 
+<img src="https://github.com/subnub/myDrive/blob/master/github_images/setup18.png?raw=true" width="650">
+</div>
+
+Before myDrive starts up the myDrive server, it will first create a webUI to navigate to in order to enter the encryption key (unless you selected otherwise in the previous steps), use any web browser on the local machine, and navigate to. 
+
+http://localhost:3000
+
+<div> 
+<img src="https://github.com/subnub/myDrive/blob/master/github_images/setup12.png?raw=true" width="650">
+</div>
+
+This is the WebUI, enter the encryption key here, DO NOT lose this encryption key, there is no way to recover a lost encryption key, and all of your data will be lost. 
+
+When the encryption key is entered, myDrive will start the main server, and you should have the following output. 
+
+<div> 
+<img src="https://github.com/subnub/myDrive/blob/master/github_images/setup19.png?raw=true" width="650">
+</div>
+
+MyDrive is now running! Now just navigate to the client URL you entered earlier (Your local machine's IP address, or the domain name), and create a new account!

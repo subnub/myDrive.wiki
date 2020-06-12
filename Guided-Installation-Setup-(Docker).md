@@ -106,6 +106,12 @@ Users must first build the Docker image, to do this run the following command.
 
 `docker-compose build`
 
+or 
+
+`docker-compose -f docker-compose-no-mongo.yml build`
+
+Use the first build command if you're using the Docker image that includes mongoDB, use the second command if you're not using the Docker image that includes mongoDB.
+
 <div> 
 <img src="https://github.com/subnub/myDrive/blob/master/github_images/setup17.png?raw=true" width="650">
 </div>

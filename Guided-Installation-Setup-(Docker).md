@@ -3,7 +3,7 @@
 This page will help beginners to install and run myDrive, this guide will run myDrive using Docker, view the other guides to get myDrive running on a local machine or a Droplet. 
 
 1. [Installing Docker](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup-(Docker)#1-installing-docker)
-2. [Downloading myDrive]
+2. [Downloading myDrive](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup-(Docker)#2-downloading-mydrive)
 3. [Setup myDrive]
 
 ### 1. Installing Docker

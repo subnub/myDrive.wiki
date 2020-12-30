@@ -7,10 +7,10 @@ This page will help beginners to install and run myDrive, in this guide we will 
 3. [Downloading myDrive](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#3-downloading-mydrive)
 4. [Setup myDrive](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#4-setup-mydrive)
 5. [Build the project](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#5-build-the-project)
-6. [Environment Variables](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#5-environment-variables)
-7. [Rebuild myDrive](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#5-build-the-project)
-8. [Running myDrive](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#7-running-mydrive)
-9. [Entering webUI key](https://google.com)
+6. [Environment Variables](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#6-environment-variables)
+7. [Rebuild myDrive](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#7-rebuild-mydrive)
+8. [Running myDrive](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#8-running-mydrive)
+9. [Entering webUI key](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#9-entering-webui-key)
 
 ### 1. Installing Node.js
 

@@ -9,6 +9,7 @@ This page will help beginners to install and run myDrive, this guide will run my
 5. [Environment Variables](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup-(Docker)#5-environment-variables)
 6. [Building myDrive](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup-(Docker)#6-building-mydrive)
 7. [Running myDrive](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup-(Docker)#7-running-mydrive)
+8. [Entering webUI key](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup-(Docker)#8-entering-webui-key)
 
 ### 1. Installing Docker
 

@@ -25,7 +25,7 @@ Next, Download myDrive from the main Github page, the easiest way to do this is 
 
 Next unzip the file myDrive, after unzipping you'll see the myDrive source code.
 
-## 4. Build myDrive
+### 4. Build myDrive
 
 If you want to use the built in setup tools for environment variables you must first build the project. If you would rather create the environment variables manually you can skip this step. 
 

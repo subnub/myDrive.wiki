@@ -10,97 +10,59 @@ This page will help beginners to install and run myDrive, this guide will run my
 6. [Running myDrive](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup-(Docker)#6-running-mydrive)
 
 ### 1. Installing Docker
-<div>
-<img src="https://raw.githubusercontent.com/subnub/myDrive/master/github_images/dockerdownload.png" width="650">
-</div>
+
 Users will first need to install the run Docker.
 
 [Docker Download](https://docs.docker.com/get-docker/)
 
 ### 2. Downloading myDrive
-<div>
-<img src="https://github.com/subnub/myDrive/blob/master/github_images/gitdownload.png?raw=true" width="650">
-</div>
+
 Next, Download myDrive from the main Github page, the easiest way to do this is to select 'Download Zip' from the 'Clone and Download' section. But you can also clone myDrive with the following command. 
 
 `git clone https://github.com/subnub/myDrive.git`
 
 ### 3. Setup myDrive
-<div>
-<img src="https://github.com/subnub/myDrive/blob/master/github_images/unzip.png?raw=true" width="650">
-</div>
 
-Next unzip the file, you should now have the following files, after this open up a terminal in the myDrive directory.
-<div>
-<space> 
-<img src="https://github.com/subnub/myDrive/blob/master/github_images/terminal.png?raw=true" width="650">
-</div>
+Next unzip the file myDrive, after unzipping you'll see the myDrive source code.
 
-### 4. Environment Variables 
+## 4. Build myDrive
+
+If you want to use the built in setup tools for environment variables you must first build the project. If you would rather create the environment variables manually you can skip this step. 
+
+### 5. Environment Variables 
 
 Before running myDrive users must create the environment variables file, myDrive comes with a built-in tool to make this much easier, run the following command to start creating the environment variables. 
 
 `npm run setup`
 
-<div> 
-<img src="https://github.com/subnub/myDrive/blob/master/github_images/setup1.png?raw=true" width="650">
-</div>
 
-The first prompt will ask if you would like to use Docker or not, since this is the guide to run myDrive on Docker you should select 'yes'.
+You will be asked to navigate to localhost in order to complete setup, but you can also use your servers IP address or URL if you wish. Navigate to this URL in a web browser.
 
-<div> 
-<img src="https://github.com/subnub/myDrive/blob/master/github_images/setup15.png?raw=true" width="650">
-</div>
+Use Docker: Select 'yes' for this field. You will then be asked if you would like to include mongoDB with myDrive. If you would like to do this select 'yes'. If not select 'no' and enter the mongoDB URL, use this method if you are using a service such as MongoDB Atlas.
 
-Next myDrive will ask if you'd like to include mongoDB with the myDrive image, if you're using a service such as Atlas select 'no', otherwise select 'yes, in this guide we will be selecting 'yes'.
+WebUI for encryption key: Select this is you would like myDrive to first open up a web server to enter the encryption key before starting myDrive. This option is recommended to you do not need to store the encryption key in an environment variable which is less safe. This is the key/password used to encrypt all of the files and user information. Do not lose this key there is no way to recover a lost key and all data will be lost.
 
-<div> 
-<img src="https://github.com/subnub/myDrive/blob/master/github_images/setup3.png?raw=true" width="650">
-</div>
+Client URL: This is the URL/IP address you are using to access myDrive. For example if you access myDrive through myDrive.com you would enter 'http://myDrive.com".
 
-Next myDrive will ask if you'd like to use the WebUI to enter the encryption key, the encryption key is used to encrypt all the myDrive data, using the WebUI is recommended since its the most secure, but you can also select no and enter the encryption key now if you'd like.
+Pick a database: Choose the database you would like to store file chunks in. You have three options here and some of them will reveal more information you need to add.
 
-<div> 
-<img src="https://github.com/subnub/myDrive/blob/master/github_images/setup4.png?raw=true" width="650">
-</div>
+Access secret: The key/password used to sign access tokens, this can be changed at any time and will just cause users to be logged out if they do not have a valid refresh token.
 
-Next myDrive will ask for the clients URL/IP address, this is the IP address of the local machine and the port number, or just the URL if you purchased a domain name. This MUST be a valid URL even if it's just an IP address, and if you're using an IP address you must specify the port number which is 3000 by default, for example if the IP address is '192.168.0.63', you'd use the following format. 
+Refresh secret: The key/password used to sign refresh tokens, this can be changed at any time and will just cause users to be logged out.
 
-`http://192.168.0.63:3000`
+Cookie secret: The key/password used to sign cookies, this can be changed at any time and will just cause users to be logged out.
 
-<div> 
-<img src="https://github.com/subnub/myDrive/blob/master/github_images/setup5.png?raw=true" width="650">
-</div>
+Secure cookies: This will make cookies transfer only if they are on a HTTPS connection, you can only use this if you site uses an HTTPS connection. This is recommended if you can use it.
 
-Next myDrive will ask what backend you would like to use to store the file chunks, there are 3 options to choose from, Amazon's S3, the Filesystem, and then just MongoDB. We will use the Filesystem in this example, but if you'd like to use Amazon S3 or just MongoDB myDrive will guide you through each step. 
+Sendgrid for emails: Add email verification and password resets through email with sendgrid. You will be required to create a sendgrid account.
 
-<div> 
-<img src="https://github.com/subnub/myDrive/blob/master/github_images/setup6.png?raw=true" width="650">
-</div>
+Use SSL: Starts myDrive also on an https server, this requires certificates to be stored at the root of the project. If you are hosting on a site that provides SSL/HTTPS select no for this.
 
-Now enter a file path to store the myDrive chunk data in. 
+After entering all information select save.
 
-<div> 
-<img src="https://github.com/subnub/myDrive/blob/master/github_images/setup7.png?raw=true" width="650">
-</div>
+Exit out of the correct process by pressing 'ctrl+c'.
 
-Next enter a JWT secret, this is a password used to sign the JWT tokens when logging into accounts, this is different from the encryption token, and this JWT secret can be changed at any time (it was just cause all users to be signed out). 
-
-<div> 
-<img src="https://github.com/subnub/myDrive/blob/master/github_images/setup8.png?raw=true" width="650">
-</div>
-
-Next myDrive will ask if you have the SSL certificate, this allows data to be encrypted when it's sent over the internet, this is highly recommended if you plan to store sensitive data inside of myDrive, but in this guide we will select 'no' to make things simple. But if you do have the SSL certificate, use the following naming format on the root or the project. 
-
-`certificate.crt, certificate.ca-bundle, And certificate.key`
-
-<div> 
-<img src="https://github.com/subnub/myDrive/blob/master/github_images/setup16.png?raw=true" width="650">
-</div>
-
-You should get the following message if all the environment variables were created successfully. 
-
-### 5. Building myDrive
+### 6. Building myDrive
 
 Users must first build the Docker image, to do this run the following command.
 
@@ -112,13 +74,7 @@ or
 
 Use the first build command if you're using the Docker image that includes mongoDB, use the second command if you're not using the Docker image that includes mongoDB.
 
-<div> 
-<img src="https://github.com/subnub/myDrive/blob/master/github_images/setup17.png?raw=true" width="650">
-</div>
-
-If the build finishes successfully, you will get the following output. 
-
-### 6. Running myDrive 
+### 7. Running myDrive 
 
 To start myDrive use the following command. 
 
@@ -130,24 +86,22 @@ or
 
 The '-d' will run myDrive in detached mode, if you wish to keep myDrive running in the current terminal, use the first command instead. 
 
-<div> 
-<img src="https://github.com/subnub/myDrive/blob/master/github_images/setup18.png?raw=true" width="650">
-</div>
+### 8. Entering webUI key
 
-Before myDrive starts up the myDrive server, it will first create a webUI to navigate to in order to enter the encryption key (unless you selected otherwise in the previous steps), use any web browser on the local machine, and navigate to. 
+Before myDrive starts up the myDrive server, it will first create a webUI to navigate to in order to enter the encryption key (unless you selected otherwise in the previous steps), use any web browser on the local machine, and navigate to.
 
 http://localhost:3000
 
-<div> 
-<img src="https://github.com/subnub/myDrive/blob/master/github_images/setup12.png?raw=true" width="650">
-</div>
+You can also access this from your machines URL but this is not recommended since it is not over HTTPS.
 
-This is the WebUI, enter the encryption key here, DO NOT lose this encryption key, there is no way to recover a lost encryption key, and all of your data will be lost. 
+If you're using a service like SSH or a Droplet, you can forward the localhost connection safely like so:
 
-When the encryption key is entered, myDrive will start the main server, and you should have the following output. 
+`ssh -L localhost:3000:localhost:3000 username@ip_address`
 
-<div> 
-<img src="https://github.com/subnub/myDrive/blob/master/github_images/setup19.png?raw=true" width="650">
-</div>
+Note: You can also disable using the webUI for the encryption key by providing a key in the server environment variables (e.g. KEY=password), but this is not recommended because it greatly reduces security.
+
+This is the WebUI, enter the encryption key here, DO NOT lose this encryption key, there is no way to recover a lost encryption key, and all of your data will be lost.
+
+Once you enter the key myDrive will start up its normal server.
 
 MyDrive is now running! Now just navigate to the client URL you entered earlier (Your local machine's IP address, or the domain name), and create a new account!

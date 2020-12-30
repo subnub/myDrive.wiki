@@ -40,7 +40,7 @@ Now run the following command in order to install all the myDrive dependencies.
  
 `npm install`
 
-## 5. Build the project
+### 5. Build the project
 
 Next build the project with the following command.
 

@@ -6,9 +6,9 @@ This page will help beginners to install and run myDrive, in this guide we will 
 2. [Installing MongoDB](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#2-installing-mongodb)
 3. [Downloading myDrive](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#3-downloading-mydrive)
 4. [Setup myDrive](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#4-setup-mydrive)
-5. [Build the project](https://google.com)
+5. [Build the project](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#5-build-the-project)
 6. [Environment Variables](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#5-environment-variables)
-7. [Rebuild myDrive](http://google.com)
+7. [Rebuild myDrive](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#5-build-the-project)
 8. [Running myDrive](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#7-running-mydrive)
 9. [Entering webUI key](https://google.com)
 

@@ -6,9 +6,11 @@ This page will help beginners to install and run myDrive, in this guide we will 
 2. [Installing MongoDB](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#2-installing-mongodb)
 3. [Downloading myDrive](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#3-downloading-mydrive)
 4. [Setup myDrive](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#4-setup-mydrive)
-5. [Environment Variables](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#5-environment-variables)
-6. [Building myDrive](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#6-building-mydrive)
-7. [Running myDrive](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#7-running-mydrive)
+5. [Build the project](https://google.com)
+6. [Environment Variables](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#5-environment-variables)
+7. [Rebuild myDrive](http://google.com)
+8. [Running myDrive](https://github.com/subnub/myDrive/wiki/Guided-Installation-Setup#7-running-mydrive)
+9. [Entering webUI key](https://google.com)
 
 ### 1. Installing Node.js
 
@@ -38,13 +40,13 @@ Now run the following command in order to install all the myDrive dependencies.
  
 `npm install`
 
-## 6. Build the project
+## 5. Build the project
 
 Next build the project with the following command.
 
 `npm run build`
 
-### 5. Environment Variables 
+### 6. Environment Variables 
 
 Before running myDrive users must create the environment variables file, myDrive comes with a built-in tool to make this much easier, run the following command to start creating the environment variables. 
 
@@ -80,7 +82,7 @@ After entering all information select save.
 
 Exit out of the correct process by pressing 'ctrl+c'. 
 
-### 6. Rebuild myDrive
+### 7. Rebuild myDrive
 
 Rebuild myDrive using the rebuild command again, this is so myDrive will use the new environment variables. 
 
@@ -90,13 +92,13 @@ Recommended: Create the Database indexes, this will improve the mongoDB performa
 
 `npm run create-indexes-database`
 
-### 7. Running myDrive 
+### 8. Running myDrive 
 
 To start myDrive use the following command. 
 
 `npm run start`
 
-### 8. Entering webUI key
+### 9. Entering webUI key
 
 Before myDrive starts up the myDrive server, it will first create a webUI to navigate to in order to enter the encryption key (unless you selected otherwise in the previous steps), use any web browser on the local machine, and navigate to. 
 
